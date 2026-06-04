@@ -36,12 +36,20 @@ export class AppComponent {
     },
     {
       title: 'Killer Party',
-      tag: 'Game / Social',
+      tag: 'Android / Game',
       image: 'assets/killer_party.webp',
       description: 'Application Andoid d’automatisation du jeu \'Killer Party\' (Kotlin).',
       link: 'https://killer-party.en.aptoide.com/app',
       transform: ''
-    }
+    },
+    {
+      title: 'Les ateliers de poppy ',
+      tag: 'Web / App',
+      image: 'assets/poppy_in_the_sky.png',
+      description: 'Refonte / modernisation d\'un site web Jimdo en Angular et TailwindCSS.',
+      link: 'https://les-ateliers-de-poppy.netlify.app/',
+      transform: ''
+    },
   ];
 
   handleMove(event: MouseEvent, project: Project) {
@@ -51,7 +59,7 @@ export class AppComponent {
     const y = event.clientY - box.top;
     const centerX = box.width / 2;
     const centerY = box.height / 2;
-    
+
     // Calcul de l'inclinaison (10 degrés max)
     const rotateX = (centerY - y) / 10;
     const rotateY = (x - centerX) / 10;

@@ -13,7 +13,8 @@
     </h1>
 
     <p class="mt-4 max-w-md text-center text-slate-400">
-      Ingénieur logiciel spécialisé en Java, Kotlin et architectures web modernes. Découvrez mes projets et réalisations.
+      Ingénieur logiciel spécialisé en Java, Kotlin et architectures web modernes. Découvrez mes projets et
+      réalisations.
     </p>
 
     <a href="https://cv-florent-martinier.netlify.app/" target="_blank"
@@ -22,7 +23,7 @@
     </a>
   </section>
 
-  <section class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+  <section class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
     <div *ngFor="let project of projects" (mousemove)="handleMove($event, project)" (mouseleave)="resetCard(project)"
       [style.transform]="project.transform"
       class="relative group bg-slate-800/50 border border-slate-700 p-8 rounded-3xl backdrop-blur-xl transition-all duration-200 ease-out cursor-pointer overflow-hidden flex flex-col items-center text-center">
