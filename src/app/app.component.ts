@@ -47,7 +47,7 @@ export class AppComponent {
       tag: 'Web / App',
       image: 'assets/poppy_in_the_sky.png',
       description: 'Refonte / modernisation d\'un site web Jimdo en Angular et TailwindCSS.',
-      link: 'https://les-ateliers-de-poppy.netlify.app/',
+      link: 'https://poppyinthesky-lesateliers.fr/',
       transform: ''
     },
   ];
